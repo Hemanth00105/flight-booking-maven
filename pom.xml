@@ -9,7 +9,7 @@
     <version>1.0.0-SNAPSHOT</version>
     <name>Flight Booking Application</name>
     <description>Java Maven Flight Booking Application</description>
-    <packaging>jar</packaging>
+    <packaging>war</packaging>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
