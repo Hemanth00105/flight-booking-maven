@@ -31,5 +31,5 @@ jobs:
       - name: Maven package
         run: mvn package
 
-      - name: Verify WAR file
-        run: ls -lh target/flight-booking-1.0.0-SNAPSHOT.war
+      - name: Verify JAR file
+        run: test -f target/flight-booking-1.0.0-SNAPSHOT.jar
