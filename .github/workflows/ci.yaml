@@ -1,4 +1,4 @@
-name: Ci pipeline to build the code
+name: CI
 
 on:
   push:
@@ -31,5 +31,5 @@ jobs:
       - name: Maven package
         run: mvn package
 
-      - name: Verify WAR file
-        run: ls -lh target/
+      - name: Verify JAR file
+        run: ls -lh target/flight-booking-1.0.0-SNAPSHOT.jar
